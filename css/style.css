@@ -1,7 +1,7 @@
-/* All common css Start */
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 .container {
   width: 1140px;
@@ -18,11 +18,8 @@ ol {
 
 body {
   font-family: "Open Sans", sans-serif;
+  background-color: #fdf8f4;
 }
-
-/* All common css End */
-
-/* Header Part Start */
 
 #headerPart {
   position: fixed;
@@ -30,6 +27,7 @@ body {
   left: 0;
   width: 100%;
   padding: 30px 0;
+  z-index: 999;
 }
 
 .menuBar {
@@ -39,12 +37,18 @@ body {
 .menu ul {
   display: flex;
 }
+
 .menuBar .logo {
-  width: 70%;
+  width: 50%;
 }
 .menuBar .menu {
-  width: 20%;
+  width: 30%;
 }
+.menuBar .btn {
+  width: 20%;
+  text-align: right;
+}
+
 .menuBar .menu ul li a {
   padding: 0 20px;
   font-weight: 400;
@@ -53,39 +57,33 @@ body {
   transition: 0.4s;
 }
 
- .btn {
-  width: 20%;
-  margin-left: 50px;
-}
- .btn a {
+.btn a {
   background: #fd6e0a;
-  padding: 18px 36px;
+  padding: 14px 30px;
   font-weight: 700;
   font-size: 20px;
   color: #fff;
   border-radius: 5px;
   border: 2px solid #fd6e0a;
-  transition: .9s;
+  transition: 0.4s;
 }
 .btn a:hover {
-    background:transparent;
+    background: transparent;
     color: #fd6e0a;
 }
 .menuBar .menu ul li a:hover {
   color: #fd6e0a;
 }
 
-/* Header Part End */
-
-/* banner Part start */
 #bannerPart {
   padding-top: 305px;
   padding-bottom: 260px;
-  background: url(../images/bannerBg.png);
+  background-image: url('../images/bannerBg.png'); 
   background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+  background-position: right bottom; 
+  background-size: contain;
 }
+
 .bannerContent .oneText {
   font-weight: 600;
   font-size: 45px;
@@ -117,9 +115,10 @@ body {
   margin-right: 15px;
   font-weight: 700;
   font-size: 20px;
-border: 2px solid #fd6e0a;
-transition: .9s;
-
+  border: 2px solid #fd6e0a;
+  transition: 0.4s;
+  display: inline-flex;
+  align-items: center;
 }
 .button a i {
   margin-right: 10px;
@@ -128,7 +127,4 @@ transition: .9s;
 .button a:hover {
   background: transparent;
   color: #fd6e0a;
-  
 }
-
-/* banner Part End */
