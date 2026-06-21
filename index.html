@@ -1,59 +1,201 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mary</title>
-    <!-- <link rel="stylesheet" href="css/all.min.css"> -->
-    <link
-      rel="stylesheet"
-      href="css/all.min.css"/>
+    <title>Mary - Portfolio Website</title>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Google Fonts -->
+    <link href="https://googleapis.com" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
+</head>
+<body>
+
     <!-- Header Part Start -->
     <header>
-      <div id="headerPart">
-        <div class="container">
-          <nav>
-            <div class="menuBar">
-              <div class="logo">
-                <img src="images/Mary.png" alt="Marylogo" />
-              </div>
-              <div class="menu">
-                <ul>
-                  <li><a href="#">Portfolio</a></li>
-                  <li><a href="#">Blog</a></li>
-                </ul>
-              </div>
-              <div class="btn">
-                <a href="#">Hire Me</a>
-              </div>
+        <div id="headerPart">
+            <div class="container">
+                <nav class="menuBar">
+                    <div class="logo">
+                        <img src="images/Mary.png" alt="Marylogo" />
+                    </div>
+                    <div class="menu">
+                        <ul>
+                            <li><a href="#">Portfolio</a></li>
+                            <li><a href="#">Blog</a></li>
+                        </ul>
+                    </div>
+                    <div class="btn">
+                        <a href="#">Hire Me</a>
+                    </div>
+                </nav>
             </div>
-          </nav>
         </div>
-      </div>
     </header>
     <!-- Header Part End -->
 
-    <!-- banner Part Start -->
+    <!-- Banner Part Start -->
     <div id="bannerPart">
-      <div class="container">
-        <div class="bannerContent">
-          <p class="oneText">Hi, I am</p>
-          <h1>Mary Hardy</h1>
-          <p class="twoText">
-            Shot what able cold new see hold.Friendly as an betrayed formerly
-            he. Morning because as to society behaved .
-          </p>
-          <div class="button">
-            <a href="#"><i class="fa-solid fa-download"></i>Download CV</a>
-            <a href="#"><i class="fa-solid fa-phone"></i>Contact</a>
-          </div>
+        <div class="container">
+            <div class="bannerWrapper">
+                <div class="bannerContent">
+                    <p class="oneText">Hi, I am</p>
+                    <h1>Mary Hardy</h1>
+                    <p class="twoText">
+                        Shot what able cold new see hold. Friendly as an betrayed formerly he. Morning because as to society behaved.
+                    </p>
+                    <div class="button">
+                        <a href="#" class="btn-primary"><i class="fa-solid fa-download"></i>Download CV</a>
+                        <a href="#" class="btn-secondary"><i class="fa-solid fa-phone"></i>Contact</a>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
     </div>
+    <!-- Banner Part End -->
 
-    <!-- banner Part End -->
-  </body>
-</html>
+    <!-- About Me Part Start -->
+    <section id="aboutPart">
+        <div class="container">
+            <div class="aboutCard">
+                <h2>About Me</h2>
+                <p class="aboutDesc">
+                    I am a web designer & developer with a passion for web design. I enjoy developing simple, clean and slick websites and web applications which provide real value to end users. Delivering good quality work within timelines which works efficiently is my major target.
+                </p>
+                <div class="infoGrid">
+                    <div class="infoItem">
+                        <h4>Name:</h4>
+                        <p>Mary Hardy</p>
+                    </div>
+                    <div class="infoItem">
+                        <h4>Email:</h4>
+                        <p>info@gmail.com</p>
+                    </div>
+                    <div class="infoItem">
+                        <h4>Date of birth:</h4>
+                        <p>11 November 1987</p>
+                    </div>
+                    <div class="infoItem">
+                        <h4>From:</h4>
+                        <p>Los Angeles, USA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About Me Part End -->
+
+    <!-- What I Do Part Start -->
+    <section id="servicesPart">
+        <div class="container">
+            <div class="sectionTitle text-center">
+                <h2>What I do</h2>
+                <p>I have more than 10 years experience building software for clients all over the world. Below is a quick overview of my main technical skill sets and technologies I use. Want to find out more about my experience? Check out my online resume and project portfolio.</p>
+            </div>
+            <div class="servicesGrid">
+                <div class="serviceCard">
+                    <img src="images/logo-javascript 1.png" alt="JavaScript" />
+                    <h3>Vanilla JavaScript</h3>
+                    <p>List skill/technologies here. You can change the icon above to any image you want. Note: you can also use Font Awesome icons instead.</p>
+                </div>
+                <div class="serviceCard">
+                    <img src="images/Group.png" alt="React" />
+                    <h3>React</h3>
+                    <p>List skill/technologies here. You can change the icon above to any image you want. Note: you can also use Font Awesome icons instead.</p>
+                </div>
+                <div class="serviceCard">
+                    <img src="images/nodejs-icon 1.png" alt="Node.js" />
+                    <h3>Node.js</h3>
+                    <p>List skill/technologies here. You can change the icon above to any image you want. Note: you can also use Font Awesome icons instead.</p>
+                </div>
+                <div class="serviceCard">
+                    <img src="images/mongo 1.png" alt="MongoDB" />
+                    <h3>MongoDB</h3>
+                    <p>List skill/technologies here. You can change the icon above to any image you want. Note: you can also use Font Awesome icons instead.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- What I Do Part End -->
+
+    <!-- Resume Part Start -->
+    <section id="resumePart">
+        <div class="container">
+            <h2 class="resumeMainTitle">A summary of My Resume</h2>
+            <div class="resumeGrid">
+                <!-- Education  -->
+                <div class="resumeColumn">
+                    <h3>My Education</h3>
+                    <div class="resumeItem">
+                        <h4>Master in Computer Engineering</h4>
+                        <h5>Harvard University / 2015 - 2017</h5>
+                        <p>List education details here. Provide a brief description of your educational background, specializations, or achievements during this period.</p>
+                    </div>
+                    <hr class="divider">
+                    <div class="resumeItem">
+                        <h4>Master in Computer Engineering</h4>
+                        <h5>Harvard University / 2015 - 2017</h5>
+                        <p>List education details here. Provide a brief description of your educational background, specializations, or achievements during this period.</p>
+                    </div>
+                    <hr class="divider">
+                    <div class="resumeItem">
+                        <h4>Master in Computer Engineering</h4>
+                        <h5>Harvard University / 2015 - 2017</h5>
+                        <p>List education details here. Provide a brief description of your educational background, specializations, or achievements during this period.</p>
+                    </div>
+                </div>
+                
+                <!-- Experience  -->
+                <div class="resumeColumn">
+                    <h3>My Experience</h3>
+                    <div class="resumeItem">
+                        <h4>Sr. Font End Developer</h4>
+                        <h5>Apple Inc / 2020 - Current</h5>
+                        <p>List job responsibilities here. Provide a brief summary of your role, core duties, technologies utilized, and notable milestones achieved.</p>
+                    </div>
+                    <hr class="divider">
+                    <div class="resumeItem">
+                        <h4>Jr. Font End Developer</h4>
+                        <h5>Software Lab / 2017 - 2020</h5>
+                        <p>List job responsibilities here. Provide a brief summary of your role, core duties, technologies utilized, and notable milestones achieved.</p>
+                    </div>
+                    <hr class="divider">
+                    <div class="resumeItem">
+                        <h4>HTML Developer</h4>
+                        <h5>Adobe Inc / 2015 - 2017</h5>
+                        <p>List job responsibilities here. Provide a brief summary of your role, core duties, technologies utilized, and notable milestones achieved.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="resumeActionBtn">
+                <a href="#"><i class="fa-solid fa-download"></i>Download CV</a>
+            </div>
+        </div>
+    </section>
+    <!-- Resume Part End -->
+
+    <!--  Contact Part Start -->
+    <footer>
+        <div id="footerPart">
+            <div class="container">
+                <div class="footerGrid">
+                    <div class="footerLeft">
+                        <h3>Lets Connect</h3>
+                        <p>Please fill out the form on this right side to get in touch with me. You can also follow me on my social media handles.</p>
+                        <div class="socialIcons">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="footerRight">
+                        <h3>Let's Message me</h3>
+                        <form action="#" class="contactForm">
+                            <input type="text" placeholder="Your name" required />
+                            <input type="email" placeholder="Your email" required />
+                            <input class="msg" type="text" placeholder="Message"><br>
+                            <button type="submit">Submit</button>
+                        </form>
+                    </div>
+                    <!--  Contact Part End -->
