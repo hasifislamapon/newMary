@@ -88,88 +88,60 @@ body {
 }
 /* Header Part End */
 
-/* banner Part start */
-#bannerPart {
-    padding-top: 250px;
-    padding-bottom: 120px;
-    background: #fff8f3 url(../images/bannerBg.png); 
+/* banner part start */
+#bannerPart{
+    padding-top: 295px;
+    padding-bottom: 185px;
+    background: url(../images/bannerbg.png);
     background-repeat: no-repeat;
-    background-position: right center;
-    background-size: contain;
-    position: relative;
-    overflow: hidden;
+    background-position: center;
+    background-size: cover;
 }
-.bannerWrapper {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-.bannerContent {
-    width: 60%;
-}
-.bannerContent .oneText {
+.bannerContent .firstText{
     font-weight: 600;
     font-size: 45px;
     color: #474747;
 }
-.bannerContent h1 {
+.bannerContent h1{
     font-weight: 700;
     font-size: 85px;
     color: #181818;
-    padding: 10px 0 20px 0;
+   padding: 35px 0;
 }
-.bannerContent .twoText {
+.bannerContent .secondText{
     font-weight: 400;
     font-size: 18px;
     color: #757575;
-    width: 561px;
     line-height: 30px;
+    width: 561px;
 }
-.button {
+.button{
     padding-top: 30px;
 }
-.button a {
-    padding: 18px 30px;
+ .button a{
+    padding: 16px 17px;
+    background: #FD6E0A; 
+    margin-right: 20px;
     border-radius: 5px;
     font-weight: 700;
     font-size: 20px;
+    color: #FFFFFF;
+    border: 2px solid #FD6E0A;
     transition: .4s;
-    margin-right: 15px;
+   
+
 }
-.button a i {
-    margin-right: 10px;
-}
-.button .btn-primary {
-    background: #fd6e0a;
-    color: white;
-    border: 2px solid #fd6e0a;
-}
-.button .btn-primary:hover {
+.bannerContent .button a:hover{
     background: transparent;
     color: #fd6e0a;
+
 }
-.button .btn-secondary {
-    background: transparent;
-    color: #fd6e0a;
-    border: 2px solid #fd6e0a;
+.button a i{
+    padding:0 10px;
+
 }
-.button .btn-secondary:hover {
-    background: #fd6e0a;
-    color: white;
-}
-.bannerSideText {
-    position: absolute;
-    left: -40px;
-    top: 40%;
-    transform: rotate(-90deg);
-    font-size: 120px;
-    font-weight: 700;
-    color: rgba(0, 0, 0, 0.03);
-    text-transform: uppercase;
-    letter-spacing: 10px;
-    pointer-events: none;
-}
-/* banner Part End */
+
+/* banner part end */
 
 /* About Me Part Start */
 #aboutPart {
